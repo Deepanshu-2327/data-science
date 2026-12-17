@@ -77,7 +77,7 @@ def test_union_find_matches_scipy_components(resolved):
     m = dec.loc[dec.decision == "match", ["i", "j"]].to_numpy()
     g = coo_matrix((np.ones(len(m)), (m[:, 0], m[:, 1])), shape=(len(std),) * 2)
     k, ref = connected_components(g, directed=False)
-    assert len(golden) == k and pd.crosstab(labels, ref).astype(bool).sum(1).eq(1).all()
+    assert len(golden) == k and pd.crosstab(labels, ref).astype(bool).sum(axis=1).eq(1).all()
     assert labels[0] == 0 and golden.cluster_size.sum() == len(std)
 
 

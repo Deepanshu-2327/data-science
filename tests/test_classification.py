@@ -96,7 +96,7 @@ def test_logistic_gd_converges_to_sklearn_optimum(sets, name):
     Xtr, Xte, ytr, yte = sets[name] if name in sets else _gaussian_binary()
     A = np.c_[np.ones(len(Xtr)), Xtr]
     w, hist = linear.logistic_gradient_descent(A, ytr, learning_rate=1.0, max_steps=20_000, tol=1e-8)
-    ref = LogisticRegression(penalty=None, tol=1e-12, max_iter=10_000).fit(Xtr, ytr)
+    ref = LogisticRegression(C=np.inf, tol=1e-12, max_iter=10_000).fit(Xtr, ytr)   # C=inf means no penalty
     assert np.allclose(w, np.r_[ref.intercept_, ref.coef_[0]], atol=1e-4)
     assert np.all(np.diff(hist) <= 1e-12)                                  # loss never increases
     p = linear.stable_sigmoid(np.c_[np.ones(len(Xte)), Xte] @ w)

@@ -3,8 +3,13 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
-from sklearn.experimental import enable_iterative_imputer  # noqa: F401  (registers IterativeImputer)
-from sklearn.impute import IterativeImputer, KNNImputer, SimpleImputer
+from sklearn.impute import KNNImputer, SimpleImputer
+
+try:                                   # stable from scikit-learn 1.10
+    from sklearn.impute import IterativeImputer
+except ImportError:                    # older versions keep it behind an experimental flag
+    from sklearn.experimental import enable_iterative_imputer  # noqa: F401
+    from sklearn.impute import IterativeImputer
 
 
 def missingness_diagnostics(frame: pd.DataFrame, target: str, conditioning: list[str]) -> pd.DataFrame:

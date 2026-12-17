@@ -62,7 +62,7 @@ def main():
             from sklearn.linear_model import LogisticRegression
             pred = fit_logistic(Xtr, ytr, Xte)
             row["logistic (GD)"] = {"acc": np.mean(pred == yte),
-                                    "sklearn": LogisticRegression(penalty=None, max_iter=5000).fit(Xtr, ytr).score(Xte, yte),
+                                    "sklearn": LogisticRegression(C=np.inf, max_iter=5000).fit(Xtr, ytr).score(Xte, yte),
                                     "f1": metrics.binary_metrics(yte, pred)["f1"]}
         out[name] = {m: {k: (round(float(v), 4) if isinstance(v, (float, np.floating)) else v) for k, v in r.items()}
                      for m, r in row.items()}
