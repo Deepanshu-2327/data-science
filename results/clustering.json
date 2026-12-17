@@ -1,0 +1,447 @@
+{
+  "geometry": {
+    "blobs": {
+      "K-means": {
+        "silhouette": 0.836,
+        "nmi": 1.0,
+        "rand": 1.0,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.836,
+        "nmi": 1.0,
+        "rand": 1.0,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.836,
+        "nmi": 1.0,
+        "rand": 1.0,
+        "clusters": 3,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.759,
+        "nmi": 0.935,
+        "rand": 0.978,
+        "clusters": 3,
+        "noise": 6
+      },
+      "BIRCH": {
+        "silhouette": 0.836,
+        "nmi": 1.0,
+        "rand": 1.0,
+        "clusters": 3,
+        "noise": 0
+      }
+    },
+    "anisotropic": {
+      "K-means": {
+        "silhouette": 0.678,
+        "nmi": 0.974,
+        "rand": 0.993,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.678,
+        "nmi": 0.949,
+        "rand": 0.985,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.678,
+        "nmi": 0.974,
+        "rand": 0.993,
+        "clusters": 3,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.302,
+        "nmi": 0.663,
+        "rand": 0.828,
+        "clusters": 7,
+        "noise": 30
+      },
+      "BIRCH": {
+        "silhouette": 0.676,
+        "nmi": 0.974,
+        "rand": 0.993,
+        "clusters": 3,
+        "noise": 0
+      }
+    },
+    "unequal density": {
+      "K-means": {
+        "silhouette": 0.698,
+        "nmi": 0.933,
+        "rand": 0.974,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.696,
+        "nmi": 0.906,
+        "rand": 0.967,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.694,
+        "nmi": 0.89,
+        "rand": 0.958,
+        "clusters": 3,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.488,
+        "nmi": 0.809,
+        "rand": 0.906,
+        "clusters": 4,
+        "noise": 23
+      },
+      "BIRCH": {
+        "silhouette": 0.452,
+        "nmi": 0.626,
+        "rand": 0.741,
+        "clusters": 3,
+        "noise": 0
+      }
+    },
+    "moons": {
+      "K-means": {
+        "silhouette": 0.487,
+        "nmi": 0.189,
+        "rand": 0.623,
+        "clusters": 2,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.487,
+        "nmi": 0.189,
+        "rand": 0.623,
+        "clusters": 2,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.44,
+        "nmi": 0.501,
+        "rand": 0.737,
+        "clusters": 2,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.326,
+        "nmi": 1.0,
+        "rand": 1.0,
+        "clusters": 2,
+        "noise": 0
+      },
+      "BIRCH": {
+        "silhouette": 0.485,
+        "nmi": 0.223,
+        "rand": 0.644,
+        "clusters": 2,
+        "noise": 0
+      }
+    },
+    "circles": {
+      "K-means": {
+        "silhouette": 0.317,
+        "nmi": 0.0,
+        "rand": 0.498,
+        "clusters": 2,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.324,
+        "nmi": 0.0,
+        "rand": 0.498,
+        "clusters": 2,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.299,
+        "nmi": 0.217,
+        "rand": 0.543,
+        "clusters": 2,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.155,
+        "nmi": 1.0,
+        "rand": 1.0,
+        "clusters": 2,
+        "noise": 0
+      },
+      "BIRCH": {
+        "silhouette": 0.274,
+        "nmi": 0.014,
+        "rand": 0.505,
+        "clusters": 2,
+        "noise": 0
+      }
+    },
+    "noise": {
+      "K-means": {
+        "silhouette": 0.742,
+        "nmi": 0.786,
+        "rand": 0.906,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.74,
+        "nmi": 0.784,
+        "rand": 0.906,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.56,
+        "nmi": 0.593,
+        "rand": 0.716,
+        "clusters": 3,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.688,
+        "nmi": 0.918,
+        "rand": 0.977,
+        "clusters": 3,
+        "noise": 20
+      },
+      "BIRCH": {
+        "silhouette": 0.729,
+        "nmi": 0.781,
+        "rand": 0.905,
+        "clusters": 3,
+        "noise": 0
+      }
+    }
+  },
+  "real": {
+    "iris": {
+      "K-means": {
+        "silhouette": 0.48,
+        "nmi": 0.593,
+        "rand": 0.721,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.462,
+        "nmi": 0.648,
+        "rand": 0.824,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.48,
+        "nmi": 0.728,
+        "rand": 0.777,
+        "clusters": 3,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.522,
+        "nmi": 0.703,
+        "rand": 0.772,
+        "clusters": 2,
+        "noise": 4
+      },
+      "BIRCH": {
+        "silhouette": 0.456,
+        "nmi": 0.717,
+        "rand": 0.831,
+        "clusters": 3,
+        "noise": 0
+      }
+    },
+    "wine": {
+      "K-means": {
+        "silhouette": 0.286,
+        "nmi": 0.893,
+        "rand": 0.962,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.283,
+        "nmi": 0.847,
+        "rand": 0.939,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.158,
+        "nmi": 0.031,
+        "rand": 0.349,
+        "clusters": 3,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.174,
+        "nmi": 0.477,
+        "rand": 0.715,
+        "clusters": 2,
+        "noise": 42
+      },
+      "BIRCH": {
+        "silhouette": 0.232,
+        "nmi": 0.453,
+        "rand": 0.681,
+        "clusters": 3,
+        "noise": 0
+      }
+    },
+    "penguins": {
+      "K-means": {
+        "silhouette": 0.447,
+        "nmi": 0.786,
+        "rand": 0.906,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.44,
+        "nmi": 0.66,
+        "rand": 0.762,
+        "clusters": 3,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.442,
+        "nmi": 0.759,
+        "rand": 0.816,
+        "clusters": 3,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.386,
+        "nmi": 0.617,
+        "rand": 0.799,
+        "clusters": 2,
+        "noise": 33
+      },
+      "BIRCH": {
+        "silhouette": 0.438,
+        "nmi": 0.771,
+        "rand": 0.906,
+        "clusters": 3,
+        "noise": 0
+      }
+    },
+    "digits 0-4": {
+      "K-means": {
+        "silhouette": 0.16,
+        "nmi": 0.679,
+        "rand": 0.862,
+        "clusters": 5,
+        "noise": 0
+      },
+      "Mini-batch K-means": {
+        "silhouette": 0.152,
+        "nmi": 0.532,
+        "rand": 0.809,
+        "clusters": 5,
+        "noise": 0
+      },
+      "Agglomerative (average)": {
+        "silhouette": 0.643,
+        "nmi": 0.035,
+        "rand": 0.206,
+        "clusters": 5,
+        "noise": 0
+      },
+      "DBSCAN": {
+        "silhouette": 0.41,
+        "nmi": 0.052,
+        "rand": 0.258,
+        "clusters": 1,
+        "noise": 45
+      },
+      "BIRCH": {
+        "silhouette": 0.155,
+        "nmi": 0.53,
+        "rand": 0.733,
+        "clusters": 5,
+        "noise": 0
+      }
+    }
+  },
+  "high_dimensional": {
+    "nearest_over_farthest": 0.595,
+    "full (50-D)": {
+      "silhouette": 0.034,
+      "nmi": 0.587,
+      "rand": 0.782,
+      "clusters": 3,
+      "noise": 0
+    },
+    "PCA 2": {
+      "silhouette": 0.459,
+      "nmi": 0.629,
+      "rand": 0.823,
+      "clusters": 3,
+      "noise": 0
+    },
+    "PCA 5": {
+      "silhouette": 0.209,
+      "nmi": 0.703,
+      "rand": 0.861,
+      "clusters": 3,
+      "noise": 0
+    },
+    "PCA 10": {
+      "silhouette": 0.103,
+      "nmi": 0.593,
+      "rand": 0.78,
+      "clusters": 3,
+      "noise": 0
+    },
+    "PCA 20": {
+      "silhouette": 0.064,
+      "nmi": 0.588,
+      "rand": 0.783,
+      "clusters": 3,
+      "noise": 0
+    },
+    "variance_top5": 0.221
+  },
+  "scalability": [
+    {
+      "n": 500,
+      "kmeans_s": 0.0003,
+      "kmeans_distortion": 530.9033,
+      "minibatch_s": 0.0396,
+      "minibatch_distortion": 1800.8541,
+      "birch_s": 0.0059,
+      "birch_leaves": 15,
+      "birch_nmi": 1.0
+    },
+    {
+      "n": 2000,
+      "kmeans_s": 0.001,
+      "kmeans_distortion": 2276.808,
+      "minibatch_s": 0.0501,
+      "minibatch_distortion": 2277.5629,
+      "birch_s": 0.0258,
+      "birch_leaves": 16,
+      "birch_nmi": 0.9945
+    },
+    {
+      "n": 6000,
+      "kmeans_s": 0.002,
+      "kmeans_distortion": 6837.1995,
+      "minibatch_s": 0.0815,
+      "minibatch_distortion": 8343.619,
+      "birch_s": 0.0939,
+      "birch_leaves": 18,
+      "birch_nmi": 0.9992
+    }
+  ]
+}

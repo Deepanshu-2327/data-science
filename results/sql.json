@@ -1,0 +1,40 @@
+{
+  "shortest_route_3_to_9_km": 2280.5,
+  "simple_paths_3_to_9_within_5_hops": 24,
+  "cheapest_path": {
+    "path": "3,73,7,34,60,9",
+    "hops": 5,
+    "usd": 16878.72607360242
+  },
+  "nodes_on_cycles_of_length_<=3": 69,
+  "reports_under_employee_3": 41,
+  "management_chain_of_400": [
+    400,
+    95,
+    19,
+    3,
+    1
+  ],
+  "deepest_level": 4,
+  "never_shipped_items": 40,
+  "top_carriers_by_freight": [
+    {
+      "carrier": "Carrier_14",
+      "runs": 135,
+      "total_usd": 1744929.0,
+      "mean_usd": 12925.0
+    },
+    {
+      "carrier": "Carrier_16",
+      "runs": 132,
+      "total_usd": 1720692.0,
+      "mean_usd": 13036.0
+    },
+    {
+      "carrier": "Carrier_15",
+      "runs": 133,
+      "total_usd": 1606513.0,
+      "mean_usd": 12079.0
+    }
+  ]
+}

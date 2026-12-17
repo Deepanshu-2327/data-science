@@ -1,0 +1,127 @@
+{
+  "breast cancer": {
+    "k-NN": {
+      "k": 3,
+      "acc": 0.9386,
+      "sklearn": 0.9386,
+      "predict_s": 0.0145
+    },
+    "Gaussian NB": {
+      "acc": 0.9298,
+      "sklearn": 0.9298
+    },
+    "decision tree": {
+      "depth": 4,
+      "acc": 0.9211,
+      "sklearn": 0.9211
+    },
+    "random forest": {
+      "acc": 0.9474,
+      "oob_acc": 0.9501,
+      "sklearn": 0.9561
+    },
+    "logistic (GD)": {
+      "acc": 0.9649,
+      "sklearn": 0.9649,
+      "f1": 0.9714
+    }
+  },
+  "wine": {
+    "k-NN": {
+      "k": 1,
+      "acc": 0.8889,
+      "sklearn": 0.8889,
+      "predict_s": 0.0033
+    },
+    "Gaussian NB": {
+      "acc": 0.9722,
+      "sklearn": 0.9722
+    },
+    "decision tree": {
+      "depth": 4,
+      "acc": 0.6944,
+      "sklearn": 0.7222
+    },
+    "random forest": {
+      "acc": 0.9722,
+      "oob_acc": 0.9717,
+      "sklearn": 0.9444
+    }
+  },
+  "digits": {
+    "k-NN": {
+      "k": 1,
+      "acc": 0.9667,
+      "sklearn": 0.9667,
+      "predict_s": 0.0218
+    },
+    "Gaussian NB": {
+      "acc": 0.7917,
+      "sklearn": 0.7917
+    },
+    "decision tree": {
+      "depth": 8,
+      "acc": 0.8556,
+      "sklearn": 0.85
+    },
+    "random forest": {
+      "acc": 0.9694,
+      "oob_acc": 0.962,
+      "sklearn": 0.9806
+    }
+  },
+  "moons": {
+    "k-NN": {
+      "k": 9,
+      "acc": 0.93,
+      "sklearn": 0.93,
+      "predict_s": 0.0097
+    },
+    "Gaussian NB": {
+      "acc": 0.87,
+      "sklearn": 0.87
+    },
+    "decision tree": {
+      "depth": 8,
+      "acc": 0.93,
+      "sklearn": 0.93
+    },
+    "random forest": {
+      "acc": 0.925,
+      "oob_acc": 0.94,
+      "sklearn": 0.925
+    },
+    "logistic (GD)": {
+      "acc": 0.88,
+      "sklearn": 0.88,
+      "f1": 0.88
+    }
+  },
+  "circles": {
+    "k-NN": {
+      "k": 5,
+      "acc": 1.0,
+      "sklearn": 1.0,
+      "predict_s": 0.0088
+    },
+    "Gaussian NB": {
+      "acc": 0.98,
+      "sklearn": 0.98
+    },
+    "decision tree": {
+      "depth": 4,
+      "acc": 0.98,
+      "sklearn": 0.98
+    },
+    "random forest": {
+      "acc": 0.985,
+      "oob_acc": 0.9933,
+      "sklearn": 0.985
+    },
+    "logistic (GD)": {
+      "acc": 0.485,
+      "sklearn": 0.485,
+      "f1": 0.5339
+    }
+  }
+}
